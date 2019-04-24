@@ -1,4 +1,4 @@
-###Users
+### Users
 
 | __column_name__ | __data_type__ | __details__                               |
 |-----------------|---------------|-------------------------------------------|
@@ -10,8 +10,7 @@
 | date_of_birth   | date          | not null                                  |
 
 
-
-###Games
+### Games
 | __column_name__ | __data_type__ | __details__                               |
 |-----------------|---------------|-------------------------------------------|
 | id              | integer       | not null, unique, indexed, primary key    |
