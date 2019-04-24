@@ -1,1 +1,1 @@
-Welcome to the kevin.tv wiki!
+Behold! Stay tunes. kevin.tv will be live momentarily.
