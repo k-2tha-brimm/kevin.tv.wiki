@@ -1,4 +1,4 @@
-```Users```
+### ```users```
 
 |    column_name    |    data_type    |    details                                 |
 |-----------------|---------------|-------------------------------------------|
@@ -12,7 +12,7 @@
 * Users are followers and streamers. They will have many followers, and have many games_following, and have many streamers_following.
 * 
 
-```Games```
+### ```games```
 
 |    column_name   | ```data_type``` | ```details```                               |
 |-----------------|---------------|-------------------------------------------|
@@ -24,7 +24,7 @@
 
 * Each Game will have a title, belong to a category, and have many streamers and viewers.
 
-```Videos```
+### ```videos```
 
 |    column_name   | ```data_type``` | ```details```                               |
 |-----------------|---------------|-------------------------------------------|
@@ -34,7 +34,7 @@
 
 * Each video will have a title, and a foreign key indicating that it belongs to a streamer.
 
-```Follows```
+### ```follows```
 
 |    column_name   | ```data_type``` | ```details```                               |
 |-----------------|---------------|-------------------------------------------|
