@@ -1,6 +1,6 @@
 ### Users
 
-| __column_name__ | __data_type__ | __details__                               |
+| ```__column_name__ | __data_type__ | __details__                               |
 |-----------------|---------------|-------------------------------------------|
 | id              | integer       | not null, unique, indexed, primary key    |
 | username        | string        | not null, unique, indexed                 |
