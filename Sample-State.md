@@ -3,18 +3,15 @@
     games: {
       1: {
         id: 1,
-        title: "Halo 5: Guardians",
-        categoryId: 1,
+        title: "Halo 5: Guardians"
       },
       2: {
         id: 2,
-        title: "League of Legends",
-        categoryId: 5,
+        title: "League of Legends"
       },
       3: {
         id: 3,
-        title: "Grand Theft Auto 3",
-        categoryId: 7,
+        title: "Grand Theft Auto 3"
       }
     },
     users: {
