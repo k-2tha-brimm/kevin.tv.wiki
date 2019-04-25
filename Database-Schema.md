@@ -14,32 +14,32 @@
 
 ```Games```
 
-| ```column_name```| ```data_type``` | ```details```                               |
+|    column_name   | ```data_type``` | ```details```                               |
 |-----------------|---------------|-------------------------------------------|
-| id              | integer       | not null, unique, indexed, primary key    |
-| title           | string        | not null, unique, indexed                 |
-| streamers       | integer       |                                           |
-| viewers         | integer       | not null                                  |
-| category        | string        | not null, indexed                         |
+| ```id```        | integer       | not null, unique, indexed, primary key    |
+| ```title```     | string        | not null, unique, indexed                 |
+| ```streamers``` | integer       |                                           |
+| ```viewers```   | integer       | not null                                  |
+| ```category```  | string        | not null, indexed                         |
 
 * Each Game will have a title, belong to a category, and have many streamers and viewers.
 
 ```Videos```
 
-| ```column_name```| ```data_type``` | ```details```                               |
+|    column_name   | ```data_type``` | ```details```                               |
 |-----------------|---------------|-------------------------------------------|
-| id              | integer       | not null, unique, indexed, primary key    |
-| title           | string        | not null                                  |
-| streamer        | integer       | not null, indexed                         |
+| ```id```        | integer       | not null, unique, indexed, primary key    |
+| ```title```     | string        | not null                                  |
+| ```streamer```  | integer       | not null, indexed                         |
 
 * Each video will have a title, and a foreign key indicating that it belongs to a streamer.
 
 ```Follows```
 
-| ```column_name```| ```data_type``` | ```details```                               |
+|    column_name   | ```data_type``` | ```details```                               |
 |-----------------|---------------|-------------------------------------------|
-| id              | integer       | not null, unique, indexed, primary key    |
-| follower_id     | integer       | not null                                  |
-| streamer_id     | integer       | not null                                  |
+| ```id```        | integer       | not null, unique, indexed, primary key    |
+| ```follower_id```  | integer       | not null                                  |
+| ```streamer_id```  | integer       | not null                                  |
 
 * Joins table linking followers to streamers.
