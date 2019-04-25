@@ -73,4 +73,4 @@
 | ```description```  | string     |                                           |
 | ```game_id```  | integer        | not null, indexed                       |
 
-* games will belong to a particular category through the ```category_id```, which will be ```indexed```
+* categories will have many ```games``` through the ```game_id```
