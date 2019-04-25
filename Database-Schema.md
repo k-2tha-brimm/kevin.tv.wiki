@@ -2,15 +2,15 @@
 
 |    column_name    |    data_type    |    details                                 |
 |-----------------|---------------|-------------------------------------------|
-|```id```         | integer       | not null, unique, indexed, primary key    |
+|```id```         | integer       | not null, primary key                     |
 |```username```   | string        | not null, unique, indexed                 |
 |```email```      | string        | not null, unique                          |
 |```password_digest```| string        | not null                                  |
 |```session_token```| string        | not null, unique, indexed                 |
 |```date_of_birth```| date          | not null                                  |
 
-* Users are followers and streamers. They will have many followers, and have many games_following, and have many streamers_following.
-* 
+* index on ```username, unique: true```
+* index on ```session_token, unique: true```
 
 ### ```games```
 
@@ -18,11 +18,9 @@
 |-----------------|---------------|-------------------------------------------|
 | ```id```        | integer       | not null, unique, indexed, primary key    |
 | ```title```     | string        | not null, unique, indexed                 |
-| ```streamers``` | integer       |                                           |
-| ```viewers```   | integer       | not null                                  |
-| ```category```  | string        | not null, indexed                         |
+| ```category_id```  | integer        | not null, indexed                       |
 
-* Each Game will have a title, belong to a category, and have many streamers and viewers.
+* games will belong to a particular category through the ```category_id```, which will be ```indexed```
 
 ### ```videos```
 
@@ -30,9 +28,10 @@
 |-----------------|---------------|-------------------------------------------|
 | ```id```        | integer       | not null, unique, indexed, primary key    |
 | ```title```     | string        | not null                                  |
-| ```streamer```  | integer       | not null, indexed                         |
+| ```streamer_id```  | integer       | not null, indexed                         |
 
-* Each video will have a title, and a foreign key indicating that it belongs to a streamer.
+* index on ```streamer_id```
+* ```streamer_id``` references ```user```
 
 ### ```follows```
 
@@ -42,4 +41,36 @@
 | ```follower_id```  | integer       | not null                                  |
 | ```streamer_id```  | integer       | not null                                  |
 
-* Joins table linking followers to streamers.
+* ```follower_id``` and ```streamer_id``` both refer to users
+
+### ```stream```
+
+|    column_name   |    data_type    |    details                                  |
+|-----------------|---------------|-------------------------------------------|
+| ```id```        | integer       | not null, unique, indexed, primary key    |
+| ```streamer_id```  | integer       | not null                                  |
+| ```game_id```  | integer       | not null                                  |
+
+* ```game_id``` will indicate which game that the stream belongs to
+* ```streamer_id``` will indicate a belongs to association with ```users```
+
+### ```views```
+
+|    column_name   |    data_type    |    details                                  |
+|-----------------|---------------|-------------------------------------------|
+| ```id```        | integer       | not null, primary key                      |
+| ```viewer_id```  | integer       | not null                                  |
+| ```stream_id```  | integer       | not null, indexed                         |
+*  views will track ```users``` who are viewing a stream by joining the two tables
+*  in order to quickly display and update the ```current_viewers``` of a stream and, at a higher level, a game, we will want to index on ```stream_id```
+
+### ```category```
+
+|    column_name   |    data_type    |    details                                  |
+|-----------------|---------------|-------------------------------------------|
+| ```id```        | integer       | not null, primary key                     |
+| ```title```     | string        | not null, unique, indexed                 |
+| ```description```  | string     |                                           |
+| ```game_id```  | integer        | not null, indexed                       |
+
+* games will belong to a particular category through the ```category_id```, which will be ```indexed```
