@@ -1,4 +1,4 @@
-Behold! Stay tunes. kevin.tv will be live momentarily.
+Behold! Stay tuned. kevin.tv will be live momentarily.
 
 # Design Documents
 
