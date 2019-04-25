@@ -1,6 +1,6 @@
 ### Users
 
-| ```column_name``` | __data_type__ | __details__                               |
+| ```column_name``` | ```data_type``` | ```details```                              |
 |-----------------|---------------|-------------------------------------------|
 | id              | integer       | not null, unique, indexed, primary key    |
 | username        | string        | not null, unique, indexed                 |
@@ -11,7 +11,7 @@
 
 
 ### Games
-| __column_name__ | __data_type__ | __details__                               |
+| ```column_name``` | ```data_type``` | ```details```                               |
 |-----------------|---------------|-------------------------------------------|
 | id              | integer       | not null, unique, indexed, primary key    |
 | title           | string        | not null, unique, indexed                 |
@@ -21,7 +21,7 @@
 
 
 ### Videos
-| __column_name__ | __data_type__ | __details__                               |
+| ```column_name``` | ```data_type``` | ```details```                               |
 |-----------------|---------------|-------------------------------------------|
 | id              | integer       | not null, unique, indexed, primary key    |
 | title           | string        | not null                                  |
