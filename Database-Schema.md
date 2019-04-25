@@ -18,7 +18,6 @@
 |-----------------|---------------|-------------------------------------------|
 | ```id```        | integer       | not null, unique, indexed, primary key    |
 | ```title```     | string        | not null, unique, indexed                 |
-| ```category_id```  | integer        | not null, indexed                       |
 
 * games will belong to a particular category through the ```category_id```, which will be ```indexed```
 
@@ -63,14 +62,3 @@
 | ```stream_id```  | integer       | not null, indexed                         |
 *  views will track ```users``` who are viewing a stream by joining the two tables
 *  in order to quickly display and update the ```current_viewers``` of a stream and, at a higher level, a game, we will want to index on ```stream_id```
-
-### ```category```
-
-|    column_name   |    data_type    |    details                                  |
-|-----------------|---------------|-------------------------------------------|
-| ```id```        | integer       | not null, primary key                     |
-| ```title```     | string        | not null, unique, indexed                 |
-| ```description```  | string     |                                           |
-| ```game_id```  | integer        | not null, indexed                       |
-
-* categories will have many ```games``` through the ```game_id```
