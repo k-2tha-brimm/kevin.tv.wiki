@@ -1,4 +1,4 @@
-### Users
+```Users```
 
 | ```column_name``` | ```data_type``` | ```details```                              |
 |-----------------|---------------|-------------------------------------------|
@@ -9,8 +9,9 @@
 | session_token   | string        | not null, unique, indexed                 |
 | date_of_birth   | date          | not null                                  |
 
+* Users are followers and streamers. They will have many followers, and have many games_following, and have many streamers_following.
 
-### Games
+```Games```
 | ```column_name``` | ```data_type``` | ```details```                               |
 |-----------------|---------------|-------------------------------------------|
 | id              | integer       | not null, unique, indexed, primary key    |
@@ -20,7 +21,7 @@
 | category        | string        | not null, indexed                         |
 
 
-### Videos
+```Videos```
 | ```column_name``` | ```data_type``` | ```details```                               |
 |-----------------|---------------|-------------------------------------------|
 | id              | integer       | not null, unique, indexed, primary key    |
