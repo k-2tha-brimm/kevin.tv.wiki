@@ -14,7 +14,7 @@
 
 ### ```games```
 
-|    column_name   | ```data_type``` | ```details```                               |
+|    column_name   |    data_type    |    details                                  |
 |-----------------|---------------|-------------------------------------------|
 | ```id```        | integer       | not null, unique, indexed, primary key    |
 | ```title```     | string        | not null, unique, indexed                 |
@@ -26,7 +26,7 @@
 
 ### ```videos```
 
-|    column_name   | ```data_type``` | ```details```                               |
+|    column_name   |    data_type    |    details                                  |
 |-----------------|---------------|-------------------------------------------|
 | ```id```        | integer       | not null, unique, indexed, primary key    |
 | ```title```     | string        | not null                                  |
@@ -36,7 +36,7 @@
 
 ### ```follows```
 
-|    column_name   | ```data_type``` | ```details```                               |
+|    column_name   |    data_type    |    details                                  |
 |-----------------|---------------|-------------------------------------------|
 | ```id```        | integer       | not null, unique, indexed, primary key    |
 | ```follower_id```  | integer       | not null                                  |
