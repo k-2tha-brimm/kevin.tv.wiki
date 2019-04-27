@@ -17,9 +17,8 @@
 |    column_name   |    data_type    |    details                                  |
 |-----------------|---------------|-------------------------------------------|
 | ```id```        | integer       | not null, unique, indexed, primary key    |
-| ```title```     | string        | not null, unique, indexed                 |
+| ```title```     | string        | not null, unique                |
 
-* games will belong to a particular category through the ```category_id```, which will be ```indexed```
 
 ### ```videos```
 
@@ -30,7 +29,7 @@
 | ```streamer_id```  | integer       | not null, indexed                         |
 
 * index on ```streamer_id```
-* ```streamer_id``` references ```user```
+* ```streamer_id``` is a ```foreign_key``` which references ```user```
 
 ### ```follows```
 
@@ -40,7 +39,7 @@
 | ```follower_id```  | integer       | not null                                  |
 | ```streamer_id```  | integer       | not null                                  |
 
-* ```follower_id``` and ```streamer_id``` both refer to users
+* ```follower_id``` and ```streamer_id``` will both be ```foreign_keys``` which refer to users
 
 ### ```stream```
 
@@ -50,8 +49,8 @@
 | ```streamer_id```  | integer       | not null                                  |
 | ```game_id```  | integer       | not null                                  |
 
-* ```game_id``` will indicate which game that the stream belongs to
-* ```streamer_id``` will indicate a belongs to association with ```users```
+* ```game_id``` is a ```foreign_key``` that will indicate which game that stream belongs to
+* ```streamer_id``` is also a ```foreign_key``` that will indicate a belongs to association with ```users```
 
 ### ```views```
 
@@ -62,3 +61,4 @@
 | ```stream_id```  | integer       | not null, indexed                         |
 *  views will track ```users``` who are viewing a stream by joining the two tables
 *  in order to quickly display and update the ```current_viewers``` of a stream and, at a higher level, a game, we will want to index on ```stream_id```
+* ```foreign_keys``` for this table will be both ```viewer_id``` and ```stream_id```
