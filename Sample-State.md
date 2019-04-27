@@ -18,12 +18,12 @@
       14: {
         id: 14,
         username: "kevy_kev",
-        email: kevin@kevin.tv,        
+        email: "kevin@kevin.tv",        
       },
       15: {
         id: 15,
         username: "therealdevin",
-        email: devin@hotmail.com, 
+        email: "devin@hotmail.com", 
       }
     },
     follows: {
