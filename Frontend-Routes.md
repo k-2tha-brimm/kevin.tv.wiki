@@ -1,0 +1,1 @@
+The components and frontend routes will be organized as follows:
