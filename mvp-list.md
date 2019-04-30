@@ -19,6 +19,8 @@ Kevin.tv - a twitch.tv clone. Twitch is a live-video streaming service geared to
 ### 4. Users are Able to Live Stream (5/7/2019, 3.5 Days)
 * Users are able to set up their live video stream
 * Channel page should provide users the ability to edit the game and stream title
+* Live streams can be updated, either during live streaming or once they are added to 'Past Broadcasts'
+* 'Past Broadcasts' can be updated (title) or deleted at any time
 
 ### 5. Follows/Followers (5/9/2019, 2.5 Days)
 * Users can follow their favorite streamers
