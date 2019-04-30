@@ -15,10 +15,10 @@ The following components will live within the Main part of the page. There is no
   * ```GamesDirectory```
 * ```/directory/following```
   * ```LiveFollowing``` - this might be too difficult to implement...
-* ```/users/user_id```
+* ```/users/:userId```
   * ```UserChannel```
   * ```UsersVideos```
   * ```UserIsFollowing```
   * ```UsersFollowers```
-* ```/videos/video_id```
+* ```/videos/:videoId```
   * ```VideoDetails```
